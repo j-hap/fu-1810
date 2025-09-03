@@ -1,0 +1,7 @@
+#!/bin/bash
+
+for filepath in ../../questions/*.md; do
+    filename="${filepath##*/}"
+    echo "Processing $filename"
+    ./lex < "../../questions/$filename" > "../../questions-mochi/$filename"
+done
