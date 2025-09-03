@@ -5,7 +5,7 @@ Eine Lex-Spezifikation, die es ermöglicht die Lernkarten in ein Markdown
 Format zu wandeln, das die Mochi App versteht. Damit lassen sich die
 Karten auch auf mobilen Endgeräten nutzen. 
 
-Getestet auf Mac OSX 15.3.2 mit XCode
+Getestet auf Mac OSX 15.3.2
 
 *Programm kompilieren*
 ```
@@ -17,10 +17,6 @@ cc -o lex lex.yy.c
 ```
 # Gibt das gewandelte Markdown auf stdout aus
 ./lex < ../questions/ke01.md
-
-# Gibt das gewandelte Markdown und die Anzahl 
-# der Fragen auf stdout aus
-./lex -v < ../questions/ke01.md
 
 # Speichert das gewandelte Markdown in einer neuen Datei
 ./lex < ../questions/ke01.md > ../questions-mochi/ke01.md
